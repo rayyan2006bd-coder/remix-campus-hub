@@ -16,6 +16,8 @@ A single-page student life dashboard built around a restrained, Swiss-Modern des
 
 Currency throughout is Bangladeshi Taka (৳).
 
+**Live demo:** https://rayyan2006bd-coder.github.io/remix-campus-hub/
+
 ## Stack
 
 Vite · React 19 · TypeScript · Tailwind CSS (custom theme via CSS variables) · Framer Motion · Recharts · Lucide
@@ -37,6 +39,14 @@ npm run lint      # oxlint
 ## Design system
 
 Tokens live in [`src/index.css`](src/index.css) (light/dark via CSS variables) and [`tailwind.config.js`](tailwind.config.js). Shared UI primitives (Button, Card, Badge, Modal, Field, Segmented, etc.) live in [`src/design/ui.tsx`](src/design/ui.tsx). Shared types are declared in [`src/types.ts`](src/types.ts).
+
+## Deployment
+
+Every push to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml),
+which builds the app and publishes `/dist` to GitHub Pages.
+
+The Vite `base` in [`vite.config.ts`](vite.config.ts) is set to `/remix-campus-hub/` so
+assets resolve under the Pages sub-path. If you rename the repo, update `base` to match.
 
 ## Contributors
 
